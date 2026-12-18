@@ -18,7 +18,7 @@ Atuo com **ownership, autonomia e liderança hands-on**: assumo a responsabilida
 
 Hoje lidero dois produtos em paralelo: o **ServLet**, ERP e PDV com NFC-e, e a **AUTVS**, analytics e IA para empresas que usam TOTVS WinThor. Alterno a dedicação conforme a fase de cada um.
 
-**Aberto a conversas sobre CTO, Diretoria de TI, Head de Produto, Product Owner e Gerência de Projetos de TI.**
+**Aberto a conversas sobre Gerente de TI e Produto, Product Owner e Coordenação de TI/Produto — remoto, Brasil.**
 
 ---
 
